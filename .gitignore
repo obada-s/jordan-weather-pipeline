@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.local
+
+# Data
+data/
+logs/
+*.parquet
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+
+# Airflow
+airflow.cfg
+airflow.db
